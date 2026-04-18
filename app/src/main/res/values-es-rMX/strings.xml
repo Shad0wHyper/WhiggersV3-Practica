@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WhiggersV3</string>
+    <string name="Home_Screen">Inicio</string>
+    <string name="Profile_Screen">Perfil</string>
+    <string name="Location_Screen">Ubicacion</string>
+    <string name="Favorites_Screen">Favoritos</string>
+    <string name="Email_Screen">Email</string>
+    <string name="home_screen_text">Pantalla de inicio</string>
+    <string name="profile_screen_text">Pantalla de perfil</string>
+    <string name="location_screen_text">Pantalla de ubicacion</string>
+    <string name="favorites_screen_text">Pantalla de favoritos</string>
+    <string name="email_screen_text">Pantalla de email</string>
+    <string name="share_text">Mira mi nueva aplicacion WhiggersV3</string>
+    <string name="share_chooser_title">Compartir via</string>
+    <string name="fab_share_desc">Compartir</string>
+    <string name="fab_language_desc">Lenguaje</string>
+    <string name="fab_menu_desc">Menu</string>
+    <string name="back_button_desc">Atras</string>
+</resources>
